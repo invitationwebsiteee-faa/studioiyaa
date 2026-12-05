@@ -693,3 +693,6 @@ a.jasa:hover { transform: translateY(-4px); box-shadow: var(--bayang); }
   .jasa-badan { grid-template-columns: 1fr; }
   .jasa-media { max-width: 290px; }
 }
+
+/* Harga coret (promo) */
+.harga-coret { font-weight: 500; font-size: 0.85em; color: var(--tinta-lembut); text-decoration: line-through; margin-right: 0.25rem; }
