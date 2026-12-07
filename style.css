@@ -696,3 +696,24 @@ a.jasa:hover { transform: translateY(-4px); box-shadow: var(--bayang); }
 
 /* Harga coret (promo) */
 .harga-coret { font-weight: 500; font-size: 0.85em; color: var(--tinta-lembut); text-decoration: line-through; margin-right: 0.25rem; }
+
+/* Jasa desain iklan: galeri contoh (rasio story 9:16) */
+.jasa-media .galeri { position: relative; top: auto; }
+.jasa-media .galeri-slide { aspect-ratio: 9 / 16; }
+.jasa-paket { font-size: 0.95rem; color: var(--tinta); }
+.jasa-paket strong { color: var(--harga); }
+.jasa-paket span { margin-left: 0.4rem; padding: 0.15rem 0.6rem; border-radius: 999px; background-color: var(--mentega-muda); font-size: 0.8rem; font-weight: 600; }
+.jasa-paket { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.5rem; }
+.jasa-paket span { margin-left: 0; white-space: nowrap; }
+
+/* Pilihan tema undangan: gambar kecil di kiri, teks di kanan */
+.jenis-tema { display: grid; grid-template-columns: 84px 1fr; gap: 0.9rem; align-items: start; }
+.jenis-gambar { width: 84px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--lengkung-kecil, 14px); background-color: var(--pink-muda); }
+.jenis-badan { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
+@media (max-width: 420px) { .jenis-tema { grid-template-columns: 68px 1fr; gap: 0.7rem; } .jenis-gambar { width: 68px; } }
+.jenis-tema .jenis-harga { white-space: nowrap; }
+.jenis-tema .jenis-kepala { align-items: baseline; flex-wrap: wrap; gap: 0.1rem 0.75rem; }
+
+/* Halaman form data undangan */
+.form-lebar { max-width: 720px; margin-inline: auto; }
+.form-lebar iframe { display: block; min-height: 480px; border: 0; }
