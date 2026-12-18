@@ -4,6 +4,78 @@
    keberadaannya, jadi tidak error kalau elemennya tidak ada.
    ========================================================= */
 
+
+/* =========================================================
+   TEMA TERANG (senja) / GELAP (malam)
+   - Awalnya mengikuti pengaturan terang/gelap di perangkat.
+   - Tombol bisa mengganti manual; pilihannya diingat.
+   - Kalau belum pernah memilih manual dan pengaturan perangkat
+     berubah, tampilan ikut berubah.
+   Atribut data-tema="terang|gelap" dipasang di <html>.
+   ========================================================= */
+(function () {
+  var akar = document.documentElement, KUNCI = "iyaa-tema";
+  var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+  var pendengar = [];
+
+  function tersimpan() {
+    try { var t = localStorage.getItem(KUNCI); return (t === "terang" || t === "gelap") ? t : null; } catch (e) { return null; }
+  }
+  function sekarang() { return akar.getAttribute("data-tema") === "gelap" ? "gelap" : "terang"; }
+  function dariPerangkat() { return (mq && mq.matches) ? "gelap" : "terang"; }
+
+  function warnaBrowser(t) {
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (!m) { m = document.createElement("meta"); m.name = "theme-color"; document.head.appendChild(m); }
+    m.content = t === "gelap" ? "#150F26" : "#EADCEC";
+  }
+  function segarkanTombol(t) {
+    var gelap = t === "gelap";
+    var semua = document.querySelectorAll(".tema-tombol");
+    for (var i = 0; i < semua.length; i++) {
+      semua[i].setAttribute("aria-pressed", String(gelap));
+      semua[i].setAttribute("aria-label", gelap ? "Ganti ke tampilan terang (senja)" : "Ganti ke tampilan gelap (malam)");
+    }
+    var hero = document.querySelector(".taman-mode");
+    if (hero) {
+      hero.setAttribute("aria-pressed", String(gelap));
+      var teks = hero.querySelector(".taman-mode-teks"), ikon = hero.querySelector(".taman-mode-ikon");
+      if (teks) teks.textContent = gelap ? "senja" : "malam";
+      if (ikon) ikon.innerHTML = gelap ? "&#9728;" : "&#9790;";
+    }
+  }
+
+  function terapkan(t, mulus) {
+    if (mulus && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      akar.classList.add("ganti-tema");
+      clearTimeout(terapkan.tim);
+      terapkan.tim = setTimeout(function () { akar.classList.remove("ganti-tema"); }, 700);
+    }
+    akar.setAttribute("data-tema", t);
+    warnaBrowser(t); segarkanTombol(t);
+    for (var i = 0; i < pendengar.length; i++) { try { pendengar[i](t, !!mulus); } catch (e) {} }
+  }
+
+  window.IyaaTema = {
+    ambil: sekarang,
+    pantau: function (fn) { pendengar.push(fn); fn(sekarang(), false); },
+    atur: function (t) { try { localStorage.setItem(KUNCI, t); } catch (e) {} terapkan(t, true); },
+    balik: function () { this.atur(sekarang() === "gelap" ? "terang" : "gelap"); }
+  };
+
+  // ikut perubahan pengaturan perangkat selama belum memilih manual
+  if (mq) {
+    var ubah = function () { if (!tersimpan()) terapkan(dariPerangkat(), true); };
+    if (mq.addEventListener) mq.addEventListener("change", ubah); else if (mq.addListener) mq.addListener(ubah);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    warnaBrowser(sekarang()); segarkanTombol(sekarang());
+    var semua = document.querySelectorAll(".tema-tombol");
+    for (var i = 0; i < semua.length; i++) semua[i].addEventListener("click", function () { window.IyaaTema.balik(); });
+  });
+})();
+
 document.addEventListener("DOMContentLoaded", function () {
 
   /* ============ 1. MENU DI LAYAR KECIL ============ */

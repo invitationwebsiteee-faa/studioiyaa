@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Iyaa Studio — Template Instagram & undangan digital</title>
   <meta name="description" content="Template Instagram, cover story dan reels, serta undangan digital berbentuk website. Dibuat sendiri, siap dipakai.">
+  <meta name="color-scheme" content="light dark">
+  <script>(function(){var t=null;try{t=localStorage.getItem('iyaa-tema')}catch(e){}if(t!=='terang'&&t!=='gelap'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'gelap':'terang'}document.documentElement.setAttribute('data-tema',t)})();</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,46 +22,56 @@
     <div class="wadah header-isi">
       <a href="index.html" class="logo">Iyaa<span class="logo-titik">.</span>Studio</a>
 
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navUtama">
-        <span class="nav-toggle-garis"></span>
-        <span class="nav-toggle-label">Menu</span>
-      </button>
+      <div class="header-kanan">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navUtama">
+          <span class="nav-toggle-garis"></span>
+          <span class="nav-toggle-label">Menu</span>
+        </button>
 
-      <nav class="nav" id="navUtama" aria-label="Navigasi utama">
+        <nav class="nav" id="navUtama" aria-label="Navigasi utama">
         <a href="index.html" class="nav-tautan nav-aktif">Beranda</a>
         <a href="katalog.html" class="nav-tautan">Katalog</a>
         <a href="jasa.html" class="nav-tautan">Jasa</a>
+        <a href="afiliasi.html" class="nav-tautan">Rekomendasi</a>
         <a href="#kontak" class="nav-tautan">Kontak</a>
-      </nav>
+        </nav>
+
+        <button type="button" class="tema-tombol" aria-label="Ganti tampilan terang atau gelap" aria-pressed="false" title="Ganti tampilan">
+          <svg class="tema-ikon tema-ikon-bulan" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8z" fill="currentColor"/></svg>
+          <svg class="tema-ikon tema-ikon-surya" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.6v2.4M12 19v2.4M2.6 12H5M19 12h2.4M5.4 5.4l1.7 1.7M16.9 16.9l1.7 1.7M5.4 18.6l1.7-1.7M16.9 7.1l1.7-1.7"/></g></svg>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="utama">
 
-    <!-- ============ HERO ============ -->
-    <section class="hero">
-      <div class="wadah hero-isi">
+    <!-- ============ HERO: TAMAN KUPU-KUPU ============ -->
+    <section class="taman" id="taman" data-mode="senja" aria-label="Taman kupu-kupu interaktif">
+      <canvas class="taman-kanvas" aria-hidden="true"></canvas>
 
-        <div class="hero-teks">
-          <span class="label">Template &amp; undangan digital</span>
-          <h1 class="hero-judul">Tampil cantik, tanpa ribet, <span class="judul-miring">siap kamu pakai.</span></h1>
-          <p class="hero-deskripsi">
-            Template Instagram, cover story dan reels, serta undangan berbentuk website.
-            Dibuat sendiri, tinggal ganti foto dan tulisan.
-          </p>
-          <div class="hero-aksi">
-            <a href="katalog.html" class="tombol">Lihat katalog</a>
-            <a href="https://wa.me/628165481387" class="tautan-teks">Tanya lewat WhatsApp</a>
-          </div>
+      <div class="taman-isi">
+        <p class="taman-kecil">selamat datang di Iyaa Studio</p>
+        <h1 class="taman-judul">desain <span class="taman-miring">cantik</span></h1>
+        <p class="taman-teks">template Canva, undangan digital, dan jasa kreatif</p>
+        <div class="hero-aksi taman-aksi">
+          <a href="katalog.html" class="tombol">Lihat katalog</a>
+          <a href="https://wa.me/628165481387" class="tautan-teks">Tanya lewat WhatsApp</a>
         </div>
-
-        <div class="hero-visual" aria-hidden="true">
-          <div class="hero-kartu hero-kartu-1"><img src="asset/archive-moment-2.jpg" alt=""></div>
-          <div class="hero-kartu hero-kartu-2"><img src="asset/ootd-2.jpg" alt=""></div>
-          <div class="hero-kartu hero-kartu-3"><img src="asset/undangan-1.jpg" alt=""></div>
-        </div>
-
       </div>
+
+      <nav class="taman-menu" aria-label="Menu cepat">
+        <a href="katalog.html" class="taman-chip">katalog</a>
+        <a href="katalog.html#undangan" class="taman-chip">undangan</a>
+        <a href="jasa.html" class="taman-chip">jasa</a>
+        <a href="#kontak" class="taman-chip">kontak</a>
+      </nav>
+
+      <p class="taman-petunjuk" aria-hidden="true">sentuh taman ini, kupu-kupunya akan datang</p>
+      <button type="button" class="taman-mode" aria-pressed="false">
+        <span class="taman-mode-ikon" aria-hidden="true">&#9790;</span>
+        <span class="taman-mode-teks">malam</span>
+      </button>
     </section>
 
     <!-- ============ KATEGORI ============ -->
@@ -97,51 +109,116 @@
           <a href="katalog.html" class="tautan-teks">Lihat semua</a>
         </div>
 
-        <div class="produk-kisi">
-          <article class="produk">
-            <a href="template-undangan.html" class="produk-tautan">
-              <div class="produk-gambar">
-                <img src="asset/undangan-1.jpg" alt="Empat tema undangan digital website tampil di layar HP: klasik, Jawa Garden, Fantasy, dan pink" loading="lazy">
-                <span class="produk-tipe">Website</span>
-              </div>
-              <h3 class="produk-nama">Undangan Digital Website</h3>
-            </a>
-            <p class="produk-catatan">4 pilihan tema, dibuatkan sampai jadi lewat link</p>
-            <p class="produk-harga">Rp 50.000</p>
-          </article>
-          <article class="produk">
-            <a href="template-pixel-sky.html" class="produk-tautan">
-              <div class="produk-gambar">
-                <img src="asset/pixel-sky-1.jpg" alt="Template Pixel Sky versi postingan: hasil dengan foto pantai dan kertas sobek pink" loading="lazy">
-                <span class="produk-tipe">Canva</span>
-              </div>
-              <h3 class="produk-nama">Template Canva “Pixel Sky”</h3>
-            </a>
-            <p class="produk-catatan">Postingan + story, langit biru dan hati pixel</p>
-            <p class="produk-harga"><s class="harga-coret">Rp 20.000</s> Rp 14.000</p>
-          </article>
-          <article class="produk">
-            <a href="template-archive-moment.html" class="produk-tautan">
-              <div class="produk-gambar">
-                <img src="asset/archive-moment-1.jpg" alt="Template Archive Moment versi postingan dan story, tema pink" loading="lazy">
-                <span class="produk-tipe">Canva</span>
-              </div>
-              <h3 class="produk-nama">Template Canva “Archive Moment”</h3>
-            </a>
-            <p class="produk-catatan">Postingan + story, tema pink</p>
-            <p class="produk-harga"><s class="harga-coret">Rp 20.000</s> Rp 14.000</p>
-          </article>
-          <article class="produk">
-            <a href="template-ootd.html" class="produk-tautan">
-              <div class="produk-gambar">
-                <img src="asset/ootd-1.jpg" alt="Template Outfit of the Day versi postingan dan story, tema pink" loading="lazy">
-                <span class="produk-tipe">Canva</span>
-              </div>
-              <h3 class="produk-nama">Template Canva “Outfit of the Day”</h3>
-            </a>
-            <p class="produk-catatan">Postingan + story, tema pink</p>
-            <p class="produk-harga"><s class="harga-coret">Rp 20.000</s> Rp 14.000</p>
-          </article>
+
+        <div class="etalase" id="etalase" role="group" aria-roledescription="carousel" aria-label="Produk pilihan" tabindex="-1"
+             style="--e-bg:#6E4596;--e-acc:#FFD9A0;--e-accink:#3A1F55">
+          <div class="et-panggung">
+        <div class="et-slide on" data-k="0" data-bg="#6E4596" data-acc="#FFD9A0" data-accink="#3A1F55" data-href="template-undangan.html" aria-hidden="false" style="--s-bg2:#B07FD6;--pa:#FFD9A0;--pb:#B07FD6;--kataw:rgba(40,10,70,.30)">
+          <div class="et-kata" aria-hidden="true">UNDANGAN</div>
+          <div class="et-p" style="left:36%;top:14%;width:13.5vmin;--sx:-16.8vw;--sy:-36vh;z-index:3"><span style="--d:5s;--dl:-0.0s"><img src="asset/kupu-biru-kecil.webp" alt="" draggable="false"></span></div><div class="et-p et-kabur" style="left:74%;top:12%;width:5.6vmin;--sx:28.8vw;--sy:-38vh;z-index:1"><span style="--d:6s;--dl:-0.7s"><i class="et-kelopak"></i></span></div><div class="et-p" style="left:74%;top:74%;width:16.5vmin;--sx:28.8vw;--sy:24vh;z-index:3"><span style="--d:7s;--dl:-1.4s"><img src="asset/kupu-ungu-kecil.webp" alt="" draggable="false"></span></div><div class="et-p" style="left:33%;top:78%;width:6.4vmin;--sx:-20.4vw;--sy:28vh;z-index:3"><span style="--d:8s;--dl:-2.1s"><i class="et-kelopak"></i></span></div><div class="et-p et-kabur" style="left:64%;top:86%;width:10.2vmin;--sx:16.8vw;--sy:36vh;z-index:1"><span style="--d:5s;--dl:-2.8s"><i class="et-orb"></i></span></div><div class="et-p" style="left:46%;top:88%;width:5.6vmin;--sx:-4.8vw;--sy:38vh;z-index:3"><span style="--d:6s;--dl:-3.5s"><i class="et-kelopak"></i></span></div><div class="et-p et-kabur" style="left:90%;top:30%;width:8.5vmin;--sx:48.0vw;--sy:-20vh;z-index:1"><span style="--d:7s;--dl:-4.2s"><i class="et-orb"></i></span></div><div class="et-p et-kabur" style="left:30%;top:40%;width:4.8vmin;--sx:-24.0vw;--sy:-10vh;z-index:1"><span style="--d:8s;--dl:-4.9s"><i class="et-kelopak"></i></span></div><div class="et-p" style="left:58%;top:8%;width:4.0vmin;--sx:9.6vw;--sy:-42vh;z-index:3"><span style="--d:5s;--dl:-5.6s"><i class="et-kelopak"></i></span></div><div class="et-p et-kabur" style="left:44%;top:6%;width:6.8vmin;--sx:-7.2vw;--sy:-44vh;z-index:1"><span style="--d:6s;--dl:-6.3s"><i class="et-orb"></i></span></div>
+          <div class="et-kartu"><div class="et-bayang"></div><div class="et-miring"><img src="asset/undangan-1.jpg" alt="Empat tema undangan digital website tampil di layar HP" draggable="false" width="1080" height="1350" decoding="async"></div></div>
+        </div>
+        <div class="et-slide r" data-k="1" data-bg="#3E6B4B" data-acc="#E4F59A" data-accink="#1F3322" data-href="template-pixel-sky.html" aria-hidden="true" style="--s-bg2:#8FBA84;--pa:#E4F59A;--pb:#8FBA84;--kataw:rgba(10,40,20,.30)">
+          <div class="et-kata" aria-hidden="true">PIXEL SKY</div>
+          <div class="et-p" style="left:36%;top:14%;width:7.2vmin;--sx:-16.8vw;--sy:-36vh;z-index:3"><span style="--d:5s;--dl:-0.0s"><i class="et-kelopak"></i></span></div><div class="et-p et-kabur" style="left:74%;top:12%;width:10.5vmin;--sx:28.8vw;--sy:-38vh;z-index:1"><span style="--d:6s;--dl:-0.7s"><img src="asset/kupu-ungu-kecil.webp" alt="" draggable="false"></span></div><div class="et-p" style="left:74%;top:74%;width:8.8vmin;--sx:28.8vw;--sy:24vh;z-index:3"><span style="--d:7s;--dl:-1.4s"><i class="et-kelopak"></i></span></div><div class="et-p" style="left:33%;top:78%;width:13.6vmin;--sx:-20.4vw;--sy:28vh;z-index:3"><span style="--d:8s;--dl:-2.1s"><i class="et-orb"></i></span></div><div class="et-p et-kabur" style="left:64%;top:86%;width:4.8vmin;--sx:16.8vw;--sy:36vh;z-index:1"><span style="--d:5s;--dl:-2.8s"><i class="et-kelopak"></i></span></div><div class="et-p" style="left:46%;top:88%;width:11.9vmin;--sx:-4.8vw;--sy:38vh;z-index:3"><span style="--d:6s;--dl:-3.5s"><i class="et-orb"></i></span></div><div class="et-p et-kabur" style="left:90%;top:30%;width:4.0vmin;--sx:48.0vw;--sy:-20vh;z-index:1"><span style="--d:7s;--dl:-4.2s"><i class="et-kelopak"></i></span></div><div class="et-p et-kabur" style="left:30%;top:40%;width:4.8vmin;--sx:-24.0vw;--sy:-10vh;z-index:1"><span style="--d:8s;--dl:-4.9s"><i class="et-kelopak"></i></span></div><div class="et-p" style="left:58%;top:8%;width:8.5vmin;--sx:9.6vw;--sy:-42vh;z-index:3"><span style="--d:5s;--dl:-5.6s"><i class="et-orb"></i></span></div><div class="et-p et-kabur" style="left:44%;top:6%;width:6.0vmin;--sx:-7.2vw;--sy:-44vh;z-index:1"><span style="--d:6s;--dl:-6.3s"><img src="asset/kupu-biru-kecil.webp" alt="" draggable="false"></span></div>
+          <div class="et-kartu"><div class="et-bayang"></div><div class="et-miring"><img src="asset/pixel-sky-1.jpg" alt="Template Pixel Sky versi postingan dengan foto pantai dan kertas sobek pink" draggable="false" width="1080" height="1350" decoding="async"></div></div>
+        </div>
+        <div class="et-slide r" data-k="2" data-bg="#A9406F" data-acc="#FFE0A8" data-accink="#4A1630" data-href="template-archive-moment.html" aria-hidden="true" style="--s-bg2:#EE93B8;--pa:#FFE0A8;--pb:#EE93B8;--kataw:rgba(80,10,40,.30)">
+          <div class="et-kata" aria-hidden="true">ARCHIVE</div>
+          <div class="et-p" style="left:36%;top:14%;width:13.5vmin;--sx:-16.8vw;--sy:-36vh;z-index:3"><span style="--d:5s;--dl:-0.0s"><img src="asset/kupu-ungu-kecil.webp" alt="" draggable="false"></span></div><div class="et-p et-kabur" style="left:74%;top:12%;width:5.6vmin;--sx:28.8vw;--sy:-38vh;z-index:1"><span style="--d:6s;--dl:-0.7s"><i class="et-kelopak"></i></span></div><div class="et-p" style="left:74%;top:74%;width:18.7vmin;--sx:28.8vw;--sy:24vh;z-index:3"><span style="--d:7s;--dl:-1.4s"><i class="et-orb"></i></span></div><div class="et-p" style="left:33%;top:78%;width:6.4vmin;--sx:-20.4vw;--sy:28vh;z-index:3"><span style="--d:8s;--dl:-2.1s"><i class="et-kelopak"></i></span></div><div class="et-p et-kabur" style="left:64%;top:86%;width:10.2vmin;--sx:16.8vw;--sy:36vh;z-index:1"><span style="--d:5s;--dl:-2.8s"><i class="et-orb"></i></span></div><div class="et-p" style="left:46%;top:88%;width:5.6vmin;--sx:-4.8vw;--sy:38vh;z-index:3"><span style="--d:6s;--dl:-3.5s"><i class="et-kelopak"></i></span></div><div class="et-p et-kabur" style="left:90%;top:30%;width:4.0vmin;--sx:48.0vw;--sy:-20vh;z-index:1"><span style="--d:7s;--dl:-4.2s"><i class="et-kelopak"></i></span></div><div class="et-p et-kabur" style="left:30%;top:40%;width:10.2vmin;--sx:-24.0vw;--sy:-10vh;z-index:1"><span style="--d:8s;--dl:-4.9s"><i class="et-orb"></i></span></div><div class="et-p" style="left:58%;top:8%;width:7.5vmin;--sx:9.6vw;--sy:-42vh;z-index:3"><span style="--d:5s;--dl:-5.6s"><img src="asset/kupu-biru-kecil.webp" alt="" draggable="false"></span></div><div class="et-p et-kabur" style="left:44%;top:6%;width:3.2vmin;--sx:-7.2vw;--sy:-44vh;z-index:1"><span style="--d:6s;--dl:-6.3s"><i class="et-kelopak"></i></span></div>
+          <div class="et-kartu"><div class="et-bayang"></div><div class="et-miring"><img src="asset/archive-moment-1.jpg" alt="Template Archive Moment versi postingan dan story, tema pink" draggable="false" width="1080" height="1350" decoding="async"></div></div>
+        </div>
+        <div class="et-slide r" data-k="3" data-bg="#B25E33" data-acc="#FFE7B8" data-accink="#50240F" data-href="template-ootd.html" aria-hidden="true" style="--s-bg2:#F2AC80;--pa:#FFE7B8;--pb:#F2AC80;--kataw:rgba(90,30,0,.28)">
+          <div class="et-kata" aria-hidden="true">OOTD</div>
+          <div class="et-p" style="left:36%;top:14%;width:7.2vmin;--sx:-16.8vw;--sy:-36vh;z-index:3"><span style="--d:5s;--dl:-0.0s"><i class="et-kelopak"></i></span></div><div class="et-p et-kabur" style="left:74%;top:12%;width:11.9vmin;--sx:28.8vw;--sy:-38vh;z-index:1"><span style="--d:6s;--dl:-0.7s"><i class="et-orb"></i></span></div><div class="et-p" style="left:74%;top:74%;width:8.8vmin;--sx:28.8vw;--sy:24vh;z-index:3"><span style="--d:7s;--dl:-1.4s"><i class="et-kelopak"></i></span></div><div class="et-p" style="left:33%;top:78%;width:13.6vmin;--sx:-20.4vw;--sy:28vh;z-index:3"><span style="--d:8s;--dl:-2.1s"><i class="et-orb"></i></span></div><div class="et-p et-kabur" style="left:64%;top:86%;width:4.8vmin;--sx:16.8vw;--sy:36vh;z-index:1"><span style="--d:5s;--dl:-2.8s"><i class="et-kelopak"></i></span></div><div class="et-p" style="left:46%;top:88%;width:5.6vmin;--sx:-4.8vw;--sy:38vh;z-index:3"><span style="--d:6s;--dl:-3.5s"><i class="et-kelopak"></i></span></div><div class="et-p et-kabur" style="left:90%;top:30%;width:8.5vmin;--sx:48.0vw;--sy:-20vh;z-index:1"><span style="--d:7s;--dl:-4.2s"><i class="et-orb"></i></span></div><div class="et-p et-kabur" style="left:30%;top:40%;width:9.0vmin;--sx:-24.0vw;--sy:-10vh;z-index:1"><span style="--d:8s;--dl:-4.9s"><img src="asset/kupu-biru-kecil.webp" alt="" draggable="false"></span></div><div class="et-p" style="left:58%;top:8%;width:4.0vmin;--sx:9.6vw;--sy:-42vh;z-index:3"><span style="--d:5s;--dl:-5.6s"><i class="et-kelopak"></i></span></div><div class="et-p et-kabur" style="left:44%;top:6%;width:6.0vmin;--sx:-7.2vw;--sy:-44vh;z-index:1"><span style="--d:6s;--dl:-6.3s"><img src="asset/kupu-ungu-kecil.webp" alt="" draggable="false"></span></div>
+          <div class="et-kartu"><div class="et-bayang"></div><div class="et-miring"><img src="asset/ootd-1.jpg" alt="Template Outfit of the Day versi postingan dan story, tema pink" draggable="false" width="1080" height="1350" decoding="async"></div></div>
+        </div>
+        <div class="et-slide r" data-k="4" data-bg="#35669E" data-acc="#FFB8AA" data-accink="#3F1B16" data-href="template-carousel.html" aria-hidden="true" style="--s-bg2:#86B6E4;--pa:#FFB8AA;--pb:#86B6E4;--kataw:rgba(8,30,70,.30)">
+          <div class="et-kata" aria-hidden="true">FRESH</div>
+          <div class="et-p" style="left:36%;top:14%;width:15.3vmin;--sx:-16.8vw;--sy:-36vh;z-index:3"><span style="--d:5s;--dl:-0.0s"><i class="et-orb"></i></span></div><div class="et-p et-kabur" style="left:74%;top:12%;width:5.6vmin;--sx:28.8vw;--sy:-38vh;z-index:1"><span style="--d:6s;--dl:-0.7s"><i class="et-kelopak"></i></span></div><div class="et-p" style="left:74%;top:74%;width:18.7vmin;--sx:28.8vw;--sy:24vh;z-index:3"><span style="--d:7s;--dl:-1.4s"><i class="et-orb"></i></span></div><div class="et-p" style="left:33%;top:78%;width:6.4vmin;--sx:-20.4vw;--sy:28vh;z-index:3"><span style="--d:8s;--dl:-2.1s"><i class="et-kelopak"></i></span></div><div class="et-p et-kabur" style="left:64%;top:86%;width:4.8vmin;--sx:16.8vw;--sy:36vh;z-index:1"><span style="--d:5s;--dl:-2.8s"><i class="et-kelopak"></i></span></div><div class="et-p" style="left:46%;top:88%;width:11.9vmin;--sx:-4.8vw;--sy:38vh;z-index:3"><span style="--d:6s;--dl:-3.5s"><i class="et-orb"></i></span></div><div class="et-p et-kabur" style="left:90%;top:30%;width:7.5vmin;--sx:48.0vw;--sy:-20vh;z-index:1"><span style="--d:7s;--dl:-4.2s"><img src="asset/kupu-biru-kecil.webp" alt="" draggable="false"></span></div><div class="et-p et-kabur" style="left:30%;top:40%;width:4.8vmin;--sx:-24.0vw;--sy:-10vh;z-index:1"><span style="--d:8s;--dl:-4.9s"><i class="et-kelopak"></i></span></div><div class="et-p" style="left:58%;top:8%;width:7.5vmin;--sx:9.6vw;--sy:-42vh;z-index:3"><span style="--d:5s;--dl:-5.6s"><img src="asset/kupu-ungu-kecil.webp" alt="" draggable="false"></span></div><div class="et-p et-kabur" style="left:44%;top:6%;width:3.2vmin;--sx:-7.2vw;--sy:-44vh;z-index:1"><span style="--d:6s;--dl:-6.3s"><i class="et-kelopak"></i></span></div>
+          <div class="et-kartu"><div class="et-bayang"></div><div class="et-miring"><img src="asset/carousel-1.jpg" alt="Template carousel More Fresh: judul besar berwarna coral di latar biru muda" draggable="false" width="1080" height="1350" decoding="async"></div></div>
+        </div>
+          </div>
+          <div class="et-info" aria-live="polite">
+        <div class="et-info-item on" data-k="0" aria-hidden="false" style="--acc:#FFD9A0;--accink:#3A1F55">
+          <p class="et-kick">Website · 4 pilihan tema</p>
+          <h3 class="et-nama">Undangan Digital Website</h3>
+          <p class="et-tag">Satu link, dibuatkan sampai jadi.</p>
+          <p class="et-desc">Undangan digital berbentuk link. Kamu kirim datanya, aku yang buatkan sampai jadi.</p>
+          <div class="et-chips"><span>4 tema</span><span>Dibuatkan sampai jadi</span><span>Bonus desain Canva</span></div>
+          <p class="et-harga"><small>per undangan</small><b>Rp 50.000</b></p>
+          <a href="template-undangan.html" class="et-tombol">Lihat produk <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="et-info-item" data-k="1" aria-hidden="true" style="--acc:#E4F59A;--accink:#1F3322">
+          <p class="et-kick">Template Canva</p>
+          <h3 class="et-nama">Pixel Sky</h3>
+          <p class="et-tag">Langit biru, hati pixel.</p>
+          <p class="et-desc">Bernuansa langit biru dan bukit hijau dengan sentuhan pink. Ada versi postingan dan story.</p>
+          <div class="et-chips"><span>Postingan</span><span>Story</span><span>Edit selamanya</span></div>
+          <p class="et-harga"><small>postingan + story</small><b><s>Rp 20.000</s> Rp 14.000</b></p>
+          <a href="template-pixel-sky.html" class="et-tombol" tabindex="-1">Lihat produk <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="et-info-item" data-k="2" aria-hidden="true" style="--acc:#FFE0A8;--accink:#4A1630">
+          <p class="et-kick">Template Canva</p>
+          <h3 class="et-nama">Archive Moment</h3>
+          <p class="et-tag">Arsipkan momenmu.</p>
+          <p class="et-desc">Tema pink dengan bingkai pemutar musik, strip foto, bingkai lingkaran, dan perangko.</p>
+          <div class="et-chips"><span>Pemutar musik</span><span>Strip foto</span><span>Perangko</span></div>
+          <p class="et-harga"><small>postingan + story</small><b><s>Rp 20.000</s> Rp 14.000</b></p>
+          <a href="template-archive-moment.html" class="et-tombol" tabindex="-1">Lihat produk <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="et-info-item" data-k="3" aria-hidden="true" style="--acc:#FFE7B8;--accink:#50240F">
+          <p class="et-kick">Template Canva</p>
+          <h3 class="et-nama">Outfit of the Day</h3>
+          <p class="et-tag">Outfit hari ini, tampil rapi.</p>
+          <p class="et-desc">Tema pink dengan bingkai foto bergelombang, polaroid, dan buku diary.</p>
+          <div class="et-chips"><span>Bingkai bergelombang</span><span>Polaroid</span><span>Buku diary</span></div>
+          <p class="et-harga"><small>postingan + story</small><b><s>Rp 20.000</s> Rp 14.000</b></p>
+          <a href="template-ootd.html" class="et-tombol" tabindex="-1">Lihat produk <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="et-info-item" data-k="4" aria-hidden="true" style="--acc:#FFB8AA;--accink:#3F1B16">
+          <p class="et-kick">Template Canva · Carousel</p>
+          <h3 class="et-nama">More Fresh</h3>
+          <p class="et-tag">Lima slide, satu cerita.</p>
+          <p class="et-desc">Carousel 5 slide untuk promo produk: judul, produk, perbandingan, dan ajakan beli.</p>
+          <div class="et-chips"><span>5 slide</span><span>Biru + coral</span><span>Promo produk</span></div>
+          <p class="et-harga"><small>carousel 5 slide</small><b><s>Rp 20.000</s> Rp 14.000</b></p>
+          <a href="template-carousel.html" class="et-tombol" tabindex="-1">Lihat produk <span aria-hidden="true">→</span></a>
+        </div>
+          </div>
+          <aside class="et-panel" aria-label="Isi paket">
+            <h3>Yang kamu dapat</h3>
+            <div class="et-panel-isi">
+          <div class="et-panel-item on" data-k="0" aria-hidden="false">
+            <ul><li>Pilih 1 dari 4 tema</li><li>Isi data lewat form setelah bayar</li><li>Gratis 1 desain undangan Canva</li></ul>
+            <p class="et-bayar">Bayar lewat QRIS, e-wallet, atau transfer bank.</p>
+          </div>
+          <div class="et-panel-item" data-k="1" aria-hidden="true">
+            <ul><li>Postingan 1080 × 1350 px</li><li>Story 1080 × 1920 px</li><li>Link template Canva</li></ul>
+            <p class="et-bayar">Bayar lewat QRIS, e-wallet, atau transfer bank.</p>
+          </div>
+          <div class="et-panel-item" data-k="2" aria-hidden="true">
+            <ul><li>Postingan 1080 × 1350 px</li><li>Story 1080 × 1920 px</li><li>Link template Canva</li></ul>
+            <p class="et-bayar">Bayar lewat QRIS, e-wallet, atau transfer bank.</p>
+          </div>
+          <div class="et-panel-item" data-k="3" aria-hidden="true">
+            <ul><li>Postingan 1080 × 1350 px</li><li>Story 1080 × 1920 px</li><li>Link template Canva</li></ul>
+            <p class="et-bayar">Bayar lewat QRIS, e-wallet, atau transfer bank.</p>
+          </div>
+          <div class="et-panel-item" data-k="4" aria-hidden="true">
+            <ul><li>Carousel 1080 × 1350 px</li><li>5 slide siap diedit</li><li>Link template Canva</li></ul>
+            <p class="et-bayar">Bayar lewat QRIS, e-wallet, atau transfer bank.</p>
+          </div>
+            </div>
+          </aside>
+          <div class="et-mob"><a href="template-undangan.html" class="et-tombol" id="etMob">Lihat produk <span aria-hidden="true">→</span></a></div>
+          <div class="et-bar">
+            <span class="et-hitung"><b id="etNo">01</b> / 05</span>
+            <button type="button" class="et-panah" id="etPrev" aria-label="Produk sebelumnya">←</button>
+            <div class="et-thumbs" id="etThumbs"><button type="button" aria-label="Undangan Digital Website" data-k="0" aria-current="true"><img src="asset/undangan-1.jpg" alt="" loading="lazy" draggable="false"></button><button type="button" aria-label="Pixel Sky" data-k="1"><img src="asset/pixel-sky-1.jpg" alt="" loading="lazy" draggable="false"></button><button type="button" aria-label="Archive Moment" data-k="2"><img src="asset/archive-moment-1.jpg" alt="" loading="lazy" draggable="false"></button><button type="button" aria-label="Outfit of the Day" data-k="3"><img src="asset/ootd-1.jpg" alt="" loading="lazy" draggable="false"></button><button type="button" aria-label="More Fresh" data-k="4"><img src="asset/carousel-1.jpg" alt="" loading="lazy" draggable="false"></button></div>
+            <button type="button" class="et-panah" id="etNext" aria-label="Produk berikutnya">→</button>
+            <span class="et-petunjuk">Seret atau geser untuk melihat produk</span>
+          </div>
         </div>
       </div>
     </section>
@@ -254,6 +331,7 @@
         <a href="index.html">Beranda</a>
         <a href="katalog.html">Katalog</a>
         <a href="jasa.html">Jasa</a>
+        <a href="afiliasi.html">Rekomendasi</a>
         <a href="https://wa.me/628165481387">WhatsApp</a>
         <a href="https://www.instagram.com/iyaastudiooo">Instagram</a>
       </nav>
@@ -262,5 +340,7 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="taman.js"></script>
+  <script src="etalase.js"></script>
 </body>
 </html>

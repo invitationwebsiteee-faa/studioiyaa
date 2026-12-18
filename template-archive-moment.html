@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Template Canva “Archive Moment” — Iyaa Studio</title>
   <meta name="description" content="Template Canva tema pink untuk postingan dan story Instagram: pemutar musik, strip foto, dan perangko.">
+  <meta name="color-scheme" content="light dark">
+  <script>(function(){var t=null;try{t=localStorage.getItem('iyaa-tema')}catch(e){}if(t!=='terang'&&t!=='gelap'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'gelap':'terang'}document.documentElement.setAttribute('data-tema',t)})();</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,17 +22,25 @@
     <div class="wadah header-isi">
       <a href="index.html" class="logo">Iyaa<span class="logo-titik">.</span>Studio</a>
 
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navUtama">
-        <span class="nav-toggle-garis"></span>
-        <span class="nav-toggle-label">Menu</span>
-      </button>
+      <div class="header-kanan">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navUtama">
+          <span class="nav-toggle-garis"></span>
+          <span class="nav-toggle-label">Menu</span>
+        </button>
 
-      <nav class="nav" id="navUtama" aria-label="Navigasi utama">
+        <nav class="nav" id="navUtama" aria-label="Navigasi utama">
         <a href="index.html" class="nav-tautan">Beranda</a>
         <a href="katalog.html" class="nav-tautan nav-aktif">Katalog</a>
         <a href="jasa.html" class="nav-tautan">Jasa</a>
+        <a href="afiliasi.html" class="nav-tautan">Rekomendasi</a>
         <a href="#kontak" class="nav-tautan">Kontak</a>
-      </nav>
+        </nav>
+
+        <button type="button" class="tema-tombol" aria-label="Ganti tampilan terang atau gelap" aria-pressed="false" title="Ganti tampilan">
+          <svg class="tema-ikon tema-ikon-bulan" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8z" fill="currentColor"/></svg>
+          <svg class="tema-ikon tema-ikon-surya" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.6v2.4M12 19v2.4M2.6 12H5M19 12h2.4M5.4 5.4l1.7 1.7M16.9 16.9l1.7 1.7M5.4 18.6l1.7-1.7M16.9 7.1l1.7-1.7"/></g></svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -127,6 +137,17 @@
             <p class="produk-catatan">Postingan + story, tema pink</p>
             <p class="produk-harga"><s class="harga-coret">Rp 20.000</s> Rp 14.000</p>
           </article>
+          <article class="produk">
+            <a href="template-carousel.html" class="produk-tautan">
+              <div class="produk-gambar">
+                <img src="asset/carousel-1.jpg" alt="Template carousel More Fresh: slide judul biru muda dengan tulisan besar berwarna coral dan dua botol parfum" loading="lazy">
+                <span class="produk-tipe">Canva</span>
+              </div>
+              <h3 class="produk-nama">Template Canva “More Fresh”</h3>
+            </a>
+            <p class="produk-catatan">Carousel 5 slide untuk promo produk, biru + coral</p>
+            <p class="produk-harga"><s class="harga-coret">Rp 20.000</s> Rp 14.000</p>
+          </article>
         </div>
       </div>
     </section>
@@ -154,6 +175,7 @@
         <a href="index.html">Beranda</a>
         <a href="katalog.html">Katalog</a>
         <a href="jasa.html">Jasa</a>
+        <a href="afiliasi.html">Rekomendasi</a>
         <a href="https://wa.me/628165481387">WhatsApp</a>
         <a href="https://www.instagram.com/iyaastudiooo">Instagram</a>
       </nav>
@@ -162,5 +184,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="taman.js"></script>
 </body>
 </html>

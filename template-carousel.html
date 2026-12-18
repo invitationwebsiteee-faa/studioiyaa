@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Template Feed Instagram “Carousel” — Iyaa Studio</title>
-  <meta name="description" content="Template feed Instagram 3 slide berpalet cokelat dan krem, siap diedit di Canva.">
+  <title>Template Canva “More Fresh” — Iyaa Studio</title>
+  <meta name="description" content="Template Canva carousel 5 slide untuk promosi produk Instagram: biru muda dan coral, judul besar, perbandingan dua produk, dan ajakan beli.">
+  <meta name="color-scheme" content="light dark">
+  <script>(function(){var t=null;try{t=localStorage.getItem('iyaa-tema')}catch(e){}if(t!=='terang'&&t!=='gelap'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'gelap':'terang'}document.documentElement.setAttribute('data-tema',t)})();</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,17 +22,25 @@
     <div class="wadah header-isi">
       <a href="index.html" class="logo">Iyaa<span class="logo-titik">.</span>Studio</a>
 
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navUtama">
-        <span class="nav-toggle-garis"></span>
-        <span class="nav-toggle-label">Menu</span>
-      </button>
+      <div class="header-kanan">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navUtama">
+          <span class="nav-toggle-garis"></span>
+          <span class="nav-toggle-label">Menu</span>
+        </button>
 
-      <nav class="nav" id="navUtama" aria-label="Navigasi utama">
+        <nav class="nav" id="navUtama" aria-label="Navigasi utama">
         <a href="index.html" class="nav-tautan">Beranda</a>
         <a href="katalog.html" class="nav-tautan nav-aktif">Katalog</a>
         <a href="jasa.html" class="nav-tautan">Jasa</a>
+        <a href="afiliasi.html" class="nav-tautan">Rekomendasi</a>
         <a href="#kontak" class="nav-tautan">Kontak</a>
-      </nav>
+        </nav>
+
+        <button type="button" class="tema-tombol" aria-label="Ganti tampilan terang atau gelap" aria-pressed="false" title="Ganti tampilan">
+          <svg class="tema-ikon tema-ikon-bulan" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8z" fill="currentColor"/></svg>
+          <svg class="tema-ikon tema-ikon-surya" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.6v2.4M12 19v2.4M2.6 12H5M19 12h2.4M5.4 5.4l1.7 1.7M16.9 16.9l1.7 1.7M5.4 18.6l1.7-1.7M16.9 7.1l1.7-1.7"/></g></svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -47,37 +57,40 @@
         <!-- Galeri: geser gambarnya langsung (jari, trackpad, atau tarik dengan mouse) -->
         <div class="galeri" data-galeri>
           <div class="galeri-jalur" tabindex="0" role="region" aria-label="Galeri gambar produk, geser ke kiri atau kanan">
-            <div class="galeri-slide"><img src="asset/scrapbook-4.jpg" alt="Template feed Instagram Carousel, tiga slide menyambung"></div>
-            <div class="galeri-slide"><img src="asset/scrapbook-1.jpg" alt="Slide 1: bingkai polaroid dengan stiker" loading="lazy"></div>
-            <div class="galeri-slide"><img src="asset/scrapbook-2.jpg" alt="Slide 2: bingkai bintang dan kertas sobek" loading="lazy"></div>
-            <div class="galeri-slide"><img src="asset/scrapbook-3.jpg" alt="Slide 3: bintang besar dan kamera" loading="lazy"></div>
+            <div class="galeri-slide"><img src="asset/carousel-1.jpg" alt="Slide 1: judul More Fresh, More Calm dengan dua botol parfum"></div>
+            <div class="galeri-slide"><img src="asset/carousel-2.jpg" alt="Slide 2: produk pertama dengan tulisan More Fresh di kiri dan kanan" loading="lazy"></div>
+            <div class="galeri-slide"><img src="asset/carousel-3.jpg" alt="Slide 3: produk kedua dengan tulisan More Calm di kiri dan kanan" loading="lazy"></div>
+            <div class="galeri-slide"><img src="asset/carousel-4.jpg" alt="Slide 4: perbandingan dua produk berdampingan, More Choice" loading="lazy"></div>
+            <div class="galeri-slide"><img src="asset/carousel-5.jpg" alt="Slide 5: More Together, ajakan cek link atau chat" loading="lazy"></div>
           </div>
           <button class="galeri-panah galeri-prev" aria-label="Gambar sebelumnya" disabled><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
           <button class="galeri-panah galeri-next" aria-label="Gambar berikutnya"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
-          <div class="galeri-titik"><button class="titik titik-aktif" aria-label="Gambar 1: tiga slide menyambung"></button><button class="titik" aria-label="Gambar 2: slide 1"></button><button class="titik" aria-label="Gambar 3: slide 2"></button><button class="titik" aria-label="Gambar 4: slide 3"></button></div>
+          <div class="galeri-titik"><button class="titik titik-aktif" aria-label="Gambar 1: slide 1, judul"></button><button class="titik" aria-label="Gambar 2: slide 2, produk 1"></button><button class="titik" aria-label="Gambar 3: slide 3, produk 2"></button><button class="titik" aria-label="Gambar 4: slide 4, perbandingan"></button><button class="titik" aria-label="Gambar 5: slide 5, ajakan beli"></button></div>
         </div>
 
         <!-- Kolom kanan: informasi & tombol beli -->
         <div class="detail-info">
-          <h1 class="detail-judul">Template Feed Instagram “Carousel”</h1>
-          <p class="detail-harga">Rp 20.000</p>
+          <h1 class="detail-judul">Template Canva “More Fresh”</h1>
+          <p class="detail-harga"><s class="harga-coret">Rp 20.000</s> Rp 14.000 <span class="detail-harga-ket">carousel 5 slide, ukuran postingan</span></p>
           <p class="detail-teks">
-            Tiga slide dengan palet cokelat dan krem. Cocok untuk akun Instagram
-            yang aktif memposting kegiatan dan ingin tampil hangat serta eye catching.
+            Carousel 5 slide untuk mempromosikan produkmu: slide judul, slide per produk,
+            perbandingan dua pilihan, dan penutup ajakan beli. Nuansanya biru muda dan
+            coral dengan tulisan besar yang tegas. Foto botol di contoh hanya ilustrasi,
+            tinggal ganti dengan produkmu.
           </p>
 
-          <!-- GANTI href dengan link checkout dari Mayar / Lynk.id -->
-          <a href="https://wa.me/628165481387?text=Halo%20Iyaa%20Studio%2C%20saya%20mau%20beli%20template%20Feed%20Instagram%20Carousel%20%28Rp%2020.000%29" class="tombol tombol-lebar">Beli sekarang</a>
-          <p class="detail-catatan">Pembayaran lewat QRIS, e-wallet, atau transfer bank. File dikirim otomatis ke emailmu.</p>
+          <!-- GANTI href dengan link checkout Mayar kalau produknya sudah dibuat -->
+          <a href="https://wa.me/628165481387?text=Halo%20Iyaa%20Studio%2C%20aku%20mau%20beli%20Template%20Canva%20Carousel%20More%20Fresh." class="tombol tombol-lebar">Pesan lewat WhatsApp</a>
+          <p class="detail-catatan">Pesan lewat WhatsApp, lalu bayar lewat QRIS, e-wallet, atau transfer bank. Link template Canva dikirim setelah pembayaran.</p>
 
           <div class="lipat-kelompok">
             <details class="lipat" open>
               <summary class="lipat-judul">Yang kamu dapat</summary>
-              <div class="lipat-isi"><ul class="isi-daftar"><li>3 slide ukuran 1080 × 1350 px</li><li>1 cover Story sebagai bonus</li><li>Link template Canva, bisa diedit selamanya</li><li>Panduan ganti warna dan font (PDF)</li><li>Daftar font gratis yang dipakai</li></ul></div>
+              <div class="lipat-isi"><ul class="isi-daftar"><li>Template carousel 5 slide, 1080 × 1350 px</li><li>Slide judul, produk tunggal, perbandingan, dan ajakan beli</li><li>Link template Canva, bisa diedit selamanya</li></ul></div>
             </details>
             <details class="lipat">
               <summary class="lipat-judul">Cocok untuk</summary>
-              <div class="lipat-isi"><ul class="isi-daftar"><li>Akun pribadi</li><li>Selebgram</li><li>Konten kreator</li></ul></div>
+              <div class="lipat-isi"><ul class="isi-daftar"><li>Promosi parfum, skincare, dan makeup</li><li>Jualan di Instagram dan Shopee</li><li>Review atau rekomendasi produk</li></ul></div>
             </details>
             <details class="lipat">
               <summary class="lipat-judul">Aturan pakai</summary>
@@ -97,13 +110,13 @@
           <article class="produk">
             <a href="template-undangan.html" class="produk-tautan">
               <div class="produk-gambar">
-                <img src="asset/undangan-1.jpg" alt="Undangan digital website tampil di layar HP" loading="lazy">
+                <img src="asset/undangan-1.jpg" alt="Empat tema undangan digital website tampil di layar HP: klasik, Jawa Garden, Fantasy, dan pink" loading="lazy">
                 <span class="produk-tipe">Website</span>
               </div>
               <h3 class="produk-nama">Undangan Digital Website</h3>
             </a>
-            <p class="produk-catatan">2 pilihan tema, dibuatkan sampai jadi lewat link</p>
-            <p class="produk-harga">Mulai dari Rp 70.000</p>
+            <p class="produk-catatan">4 pilihan tema, dibuatkan sampai jadi lewat link</p>
+            <p class="produk-harga">Rp 50.000</p>
           </article>
           <article class="produk">
             <a href="template-pixel-sky.html" class="produk-tautan">
@@ -114,7 +127,7 @@
               <h3 class="produk-nama">Template Canva “Pixel Sky”</h3>
             </a>
             <p class="produk-catatan">Postingan + story, langit biru dan hati pixel</p>
-            <p class="produk-harga">Rp 14.000</p>
+            <p class="produk-harga"><s class="harga-coret">Rp 20.000</s> Rp 14.000</p>
           </article>
           <article class="produk">
             <a href="template-archive-moment.html" class="produk-tautan">
@@ -125,7 +138,7 @@
               <h3 class="produk-nama">Template Canva “Archive Moment”</h3>
             </a>
             <p class="produk-catatan">Postingan + story, tema pink</p>
-            <p class="produk-harga">Rp 15.000</p>
+            <p class="produk-harga"><s class="harga-coret">Rp 20.000</s> Rp 14.000</p>
           </article>
           <article class="produk">
             <a href="template-ootd.html" class="produk-tautan">
@@ -136,7 +149,7 @@
               <h3 class="produk-nama">Template Canva “Outfit of the Day”</h3>
             </a>
             <p class="produk-catatan">Postingan + story, tema pink</p>
-            <p class="produk-harga">Rp 15.000</p>
+            <p class="produk-harga"><s class="harga-coret">Rp 20.000</s> Rp 14.000</p>
           </article>
         </div>
       </div>
@@ -165,6 +178,7 @@
         <a href="index.html">Beranda</a>
         <a href="katalog.html">Katalog</a>
         <a href="jasa.html">Jasa</a>
+        <a href="afiliasi.html">Rekomendasi</a>
         <a href="https://wa.me/628165481387">WhatsApp</a>
         <a href="https://www.instagram.com/iyaastudiooo">Instagram</a>
       </nav>
@@ -173,5 +187,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="taman.js"></script>
 </body>
 </html>
